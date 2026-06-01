@@ -1,0 +1,1 @@
+export { findThermalBreaks } from './findThermalBreaks';
